@@ -6,6 +6,10 @@ For developers:
 
 ### adding new functions
 
+#### existing function from `graphics` package
+
+#### new functions specific to `gsplot` package
+
 ### views
 usr
 log = 'xy','x','y',''
